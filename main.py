@@ -1,4 +1,5 @@
 # These two modules allow us to run a web server.
+#initial commit
 from flask import Flask, render_template
 from flask_socketio import SocketIO
 # This module lets us pick random numbers, you can remove it later.
